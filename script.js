@@ -13,38 +13,19 @@ var hybrid = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png');
 terrain.addTo(map);
 
 // =======================
-// POPUP + HOVER
+// POPUP
 // =======================
-function highlight(e) {
-    e.target.setStyle({
-        color: "yellow"
-    });
-}
-
-function reset(e) {
-    admin.resetStyle(e.target);
-}
-
 function onEach(feature, layer) {
     let isi = "";
-
     for (let key in feature.properties) {
         isi += "<b>" + key + "</b>: " + feature.properties[key] + "<br>";
     }
-
     layer.bindPopup(isi);
-
-    layer.on({
-        mouseover: highlight,
-        mouseout: reset
-    });
 }
 
 // =======================
-// LOAD DATA
-// =======================
-
 // ADMINISTRASI
+// =======================
 fetch('data/administrasi_diy.geojson')
 .then(res => res.json())
 .then(data => {
@@ -58,27 +39,42 @@ fetch('data/administrasi_diy.geojson')
     }).addTo(map);
 });
 
+// =======================
 // JALAN
+// =======================
 fetch('data/jalan_diy.geojson')
 .then(res => res.json())
 .then(data => {
     window.jalan = L.geoJSON(data, {
-        style: {color: "red"},
+        style: {
+            color: "red",
+            weight: 2
+        },
         onEachFeature: onEach
     }).addTo(map);
 });
 
-// SUNGAI
+// =======================
+// SUNGAI (FIX BIRU TOTAL)
+// =======================
 fetch('data/sungai_diy.geojson')
 .then(res => res.json())
 .then(data => {
     window.sungai = L.geoJSON(data, {
-        style: {color: "blue"},
+        style: function(feature) {
+            return {
+                color: "#0000FF",   // BIRU
+                weight: 2,
+                opacity: 1
+            };
+        },
         onEachFeature: onEach
     }).addTo(map);
 });
 
+// =======================
 // TITIK
+// =======================
 var iconKab = L.icon({
     iconUrl: 'https://cdn-icons-png.flaticon.com/512/684/684908.png',
     iconSize: [30,30]
@@ -118,7 +114,7 @@ setTimeout(function(){
 }, 2000);
 
 // =======================
-// LEGEND (ADMIN HITAM)
+// LEGEND
 // =======================
 var legend = L.control({position: 'bottomright'});
 
@@ -137,7 +133,7 @@ legend.onAdd = function () {
 legend.addTo(map);
 
 // =======================
-// EASY PRINT
+// PRINT
 // =======================
 L.easyPrint({
     title: 'Print Map'

@@ -32,9 +32,9 @@ body {
     z-index: 1000;
 }
 
-/* LAYER CONTROL (DI BAWAH LOGO) */
+/* LAYER CONTROL */
 .leaflet-top.leaflet-right {
-    top: 140px; /* posisi di bawah logo */
+    top: 140px;
 }
 
 /* ABOUT */

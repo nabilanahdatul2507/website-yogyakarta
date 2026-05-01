@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "D:\\website-yogyakarta\\titik_kabupaten_diy.geojson",
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": "1", "Id": "0", "Kabupaten": "Kulonprogo", "X": "407386,3745125", "Y": "9131536,36016681" }, "geometry": { "type": "Point", "coordinates": [ 110.159901254000033, -7.855930778999948 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "2", "Id": "0", "Kabupaten": "Bantul", "X": "425807,710796517", "Y": "9128331,6534801" }, "geometry": { "type": "Point", "coordinates": [ 110.326945685000055, -7.88521802899993 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "3", "Id": "0", "Kabupaten": "Kota Yogyakarta", "X": "430578,334223033", "Y": "9137991,1802528" }, "geometry": { "type": "Point", "coordinates": [ 110.370353152000064, -7.797914213999945 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "4", "Id": "0", "Kabupaten": "Sleman", "X": "428370,442389273", "Y": "9148715,22630249" }, "geometry": { "type": "Point", "coordinates": [ 110.350477363000039, -7.70088414199995 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": "5", "Id": "0", "Kabupaten": "Gunungkidul", "X": "455456,543992718", "Y": "9120328,04558272" }, "geometry": { "type": "Point", "coordinates": [ 110.595835971000042, -7.957959408999955 ] } }
+]
+}

@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#map {
+    height: 100vh;
+}
+
+/* HEADER */
+.header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background: #2c3e50;
+    color: white;
+    padding: 8px;
+    text-align: center;
+    z-index: 1000;
+    font-weight: bold;
+}
+
+/* LOGO */
+.logo {
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    width: 70px;
+    background: white;
+    padding: 5px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+/* LAYER CONTROL (DI BAWAH LOGO) */
+.leaflet-top.leaflet-right {
+    top: 140px; /* posisi di bawah logo */
+}
+
+/* ABOUT */
+.about {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    width: 250px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* LEGEND */
+.legend {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    line-height: 18px;
+}
